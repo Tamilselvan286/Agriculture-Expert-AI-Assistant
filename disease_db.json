@@ -1,0 +1,1919 @@
+[
+  {
+    "crop": "Mango",
+    "disease": "Anthracnose",
+    "causal": "Colletotrichum gloeosporioides",
+    "symptoms": [
+      "Small angular brown to black spots on leaves",
+      "Lesions enlarge forming extensive dead areas",
+      "Black or dark-brown spots on panicles",
+      "Flower death due to coalesced lesions",
+      "Pink cushion shaped acervuli under moist conditions",
+      "Fruit rotting and premature fruit drop",
+      "Latent infection in green fruits appearing during ripening"
+    ],
+    "conditions": [
+      "High humidity",
+      "Frequent rains",
+      "Temperature 24-32°C",
+      "Wet and humid conditions during flowering",
+      "Pathogen survives on infected leaves and branch terminals"
+    ],
+    "cultural": [
+      "Removal of fallen plant debris",
+      "Pruning infected branches",
+      "Maintain proper irrigation and fertilization",
+      "Hot water treatment at 50°C for 30 minutes for post-harvest control"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Mancozeb",
+        "dosage": "0.2%"
+      },
+      {
+        "name": "Carbendazim 12% + Mancozeb 63%",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Pseudomonas fluorescens FP7",
+        "dosage": "0.5%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Die Back / Stem End Rot",
+    "causal": "Lasiodiplodia theobromae",
+    "symptoms": [
+      "Drying of twigs and branches followed by defoliation",
+      "Tree appears scorched or burnt",
+      "Sudden drying and death of branches",
+      "Gummy substance oozing from infected parts",
+      "Brown streaking of vascular tissue in old branches",
+      "Stem end rot starting from pedicel end during ripening",
+      "Latent infection in green fruits remaining quiescent until ripening"
+    ],
+    "conditions": [
+      "High summer temperatures",
+      "Relative humidity around 80%",
+      "Temperature between 25.9°C to 31.5°C",
+      "Survives in dead or diseased twigs and bark",
+      "Survives in fallen infected fruits"
+    ],
+    "cultural": [
+      "Prune infected plant parts 7-10 cm below infection site",
+      "Apply Bordeaux paste on cut ends",
+      "Harvest fruits with 5 cm stalk",
+      "Seal fruit opening with wax if harvested without stalk"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim pesticide",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Carbendazim pesticide12% + Mancozebpesticide 63%",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Powdery Mildew",
+    "causal": "Oidium mangiferae",
+    "symptoms": [
+      "Whitish powdery growth on leaves, panicles and young fruits",
+      "Distorted young leaves with white growth on underside",
+      "Premature leaf drop under severe infection",
+      "Purplish brown spots on mature leaves after fungal growth disappears",
+      "Drying of flowers due to powdery growth on inflorescence",
+      "Young fruits at peanut stage covered with mildew leading to corky tissue and fruit drop"
+    ],
+    "conditions": [
+      "Cool and dry weather during flowering",
+      "Minimum temperature 13-15°C",
+      "Maximum temperature 23-25°C",
+      "Moderate relative humidity 64-72%",
+      "Rain or mist with cooler nights",
+      "Airborne conidia spread by wind"
+    ],
+    "cultural": [
+      "Pruning of diseased leaves and panicles"
+    ],
+    "chemicals": [
+      {
+        "name": "Wettable Sulphur",
+        "dosage": "0.2%"
+      },
+      {
+        "name": "Dinocap",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Tridemorph",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Mycobutanil",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Triadimefon",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Carbendazim",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Thiophanate methyl",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Grey Leaf Blight",
+    "causal": "Pestalotia mangiferae",
+    "symptoms": [
+      "Brown spots on leaf margins and tips",
+      "Spots coalesce and become dark brown",
+      "Black dots (acervuli) appear on spots",
+      "Infection spreads along midrib",
+      "Severe defoliation within 3-4 months"
+    ],
+    "conditions": [
+      "Monsoon season",
+      "Temperature 20-25°C",
+      "High humidity",
+      "Spread through wind borne conidia and rain splashes"
+    ],
+    "cultural": [
+      "Removal of infected plant parts"
+    ],
+    "chemicals": [
+      {
+        "name": "Copper oxychloride",
+        "dosage": "0.25%"
+      },
+      {
+        "name": "Mancozeb",
+        "dosage": "0.25%"
+      },
+      {
+        "name": "Bordeaux mixture",
+        "dosage": "1.0%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Sooty Mould",
+    "causal": "Capnodium mangiferae",
+    "symptoms": [
+      "Black superficial fungal growth on leaves and twigs",
+      "Black encrustation due to honeydew secretion",
+      "Reduced photosynthesis",
+      "Reduced fruit set",
+      "Entire tree appears black in severe cases"
+    ],
+    "conditions": [
+      "High humidity",
+      "Poor ventilation in orchards",
+      "Honeydew secretion from mealybugs, scale insects and hoppers",
+      "Spread through rain splashes"
+    ],
+    "cultural": [
+      "Pruning and destruction of affected branches",
+      "Control of insect pests",
+      "Spraying 5% starch solution to remove fungal growth"
+    ],
+    "chemicals": [
+      {
+        "name": "Systemic insecticides",
+        "dosage": "As recommended"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Mango Malformation",
+    "causal": "Fusarium moniliforme var. subglutinans",
+    "symptoms": [
+      "Bunchy top appearance in nursery plants",
+      "Thickened small shoots with rudimentary leaves",
+      "Excessive vegetative branching",
+      "Witches broom appearance of panicles",
+      "Malformed inflorescence with clustered flowers",
+      "Drying of malformed heads",
+      "No fruit set in affected panicles"
+    ],
+    "conditions": [
+      "Temperature 10-15°C during December-January",
+      "Spread through diseased planting material",
+      "Sporulation on dried malformed panicles",
+      "Plants 4-8 years more susceptible"
+    ],
+    "cultural": [
+      "Destruction of diseased plants",
+      "Use disease free planting material",
+      "Pruning diseased parts 15-20 cm below healthy tissue"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Captafol",
+        "dosage": "0.2%"
+      },
+      {
+        "name": "NAA",
+        "dosage": "100-200 ppm"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Bacterial Leaf Black Spot / Canker",
+    "causal": "Xanthomonas campestris pv. mangiferae-indicae",
+    "symptoms": [
+      "Angular water soaked spots on leaves",
+      "Necrotic dark brown lesions",
+      "Bacterial exudates becoming corky",
+      "Longitudinal cracks on petioles",
+      "Cankerous lesions on twigs and fruits",
+      "Water soaked lesions on fruits turning black",
+      "Fruit drop and storage rot"
+    ],
+    "conditions": [
+      "High humidity",
+      "Surface wetness",
+      "Rain accompanied by wind",
+      "Spread through rain splashes",
+      "Survives in infected plant parts"
+    ],
+    "cultural": [
+      "Field sanitation",
+      "Removal of affected plant parts",
+      "Removal of diseased fruits during storage"
+    ],
+    "chemicals": [
+      {
+        "name": "Streptocycline",
+        "dosage": "200 ppm"
+      },
+      {
+        "name": "Agrimycin-100",
+        "dosage": "100 ppm"
+      },
+      {
+        "name": "Copper oxychloride",
+        "dosage": "0.3%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Red Rust",
+    "causal": "Cephaleuros virescens",
+    "symptoms": [
+      "Greenish grey velvety spots on leaves",
+      "Rusty reddish brown spots later",
+      "Circular elevated lesions",
+      "Creamy white mark after spore shedding",
+      "Defoliation under severe infection"
+    ],
+    "conditions": [
+      "Closed plantations",
+      "High humidity",
+      "Poor air circulation"
+    ],
+    "cultural": [
+      "Supply balanced nutrients"
+    ],
+    "chemicals": [
+      {
+        "name": "Bordeaux mixture pesticide",
+        "dosage": "1%"
+      },
+      {
+        "name": "Copper oxychloride pesticide",
+        "dosage": "0.3%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "causal": "Alternaria solani",
+    "symptoms": [
+      "Small brown spots on older leaves",
+      "Concentric ring pattern forming target board appearance",
+      "Yellowing of leaves around lesions",
+      "Defoliation under severe infection",
+      "Dark sunken lesions on stem near collar region",
+      "Dark leathery spots near stem end of fruits"
+    ],
+    "conditions": [
+      "Warm and humid weather",
+      "Temperature 24-29°C",
+      "High relative humidity",
+      "Frequent rainfall and dew",
+      "Survives in crop debris and soil"
+    ],
+    "cultural": [
+      "Use disease free seeds",
+      "Crop rotation with non-solanaceous crops",
+      "Removal and destruction of infected debris",
+      "Avoid overhead irrigation"
+    ],
+    "chemicals": [
+      {
+        "name": "Mancozeb pesticide",
+        "dosage": "0.25%"
+      },
+      {
+        "name": "Chlorothalonil pesticide",
+        "dosage": "0.2%"
+      },
+      {
+        "name": "Carbendazim pesticide",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "causal": "Phytophthora infestans",
+    "symptoms": [
+      "Large irregular water soaked lesions on leaves",
+      "White fungal growth on underside of leaves",
+      "Rapid blighting and collapse of plants",
+      "Brown greasy lesions on stems",
+      "Firm brown lesions on fruits"
+    ],
+    "conditions": [
+      "Cool and wet weather",
+      "Temperature 18-22°C",
+      "High humidity above 90%",
+      "Continuous rainfall and cloudy weather"
+    ],
+    "cultural": [
+      "Use healthy seedlings",
+      "Ensure proper spacing and aeration",
+      "Avoid water stagnation",
+      "Destroy infected plants"
+    ],
+    "chemicals": [
+      {
+        "name": "Metalaxyl pesticide + Mancozeb pesticide",
+        "dosage": "0.25%"
+      },
+      {
+        "name": "Copper oxychloride pesticide",
+        "dosage": "0.3%"
+      },
+      {
+        "name": "Cymoxanil pesticide+ Mancozeb pesticide",
+        "dosage": "0.25%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Bacterial Wilt",
+    "causal": "Ralstonia solanacearum",
+    "symptoms": [
+      "Sudden wilting of entire plant without yellowing",
+      "Wilting during daytime and partial recovery at night initially",
+      "Brown discoloration of vascular tissues",
+      "Milky bacterial ooze from cut stem in water test",
+      "Stunted growth"
+    ],
+    "conditions": [
+      "High soil moisture",
+      "Temperature 25-35°C",
+      "Poorly drained soils",
+      "Soil borne survival for long periods"
+    ],
+    "cultural": [
+      "Crop rotation with cereals",
+      "Use resistant varieties",
+      "Avoid water logging",
+      "Remove and destroy infected plants"
+    ],
+    "chemicals": [
+      {
+        "name": "Bleaching powder pesticide",
+        "dosage": "10-15 kg/ha (soil application)"
+      },
+      {
+        "name": "Streptocycline pesticide",
+        "dosage": "200 ppm"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Peanut Bud Necrosis Disease",
+    "causal": "Peanut Bud Necrosis Virus",
+    "symptoms": [
+      "Chlorotic and necrotic rings on leaves",
+      "Necrotic streaks on stem and petiole",
+      "Stunted plant growth",
+      "Upward curling of leaves",
+      "Reduced fruit set",
+      "Malformed fruits"
+    ],
+    "conditions": [
+      "Transmission by thrips",
+      "High thrips population",
+      "Warm weather conditions"
+    ],
+    "cultural": [
+      "Removal of infected plants",
+      "Use healthy seedlings",
+      "Control of thrips vectors"
+    ],
+    "chemicals": [
+      {
+        "name": "Imidacloprid pesticide",
+        "dosage": "0.05%"
+      },
+      {
+        "name": "Dimethoate pesticide",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Anthracnose",
+    "causal": "Colletotrichum gloeosporioides",
+    "symptoms": [
+      "Greyish-brown irregular spots on leaves",
+      "Leaf tissues dry and shred",
+      "Grey-brown spots on young stems causing girdling",
+      "Black necrotic areas on twigs causing dieback",
+      "Infected flowers shed causing deblossoming",
+      "Sunken black spots on ripening fruits"
+    ],
+    "conditions": [
+      "Temperature around 25°C",
+      "Relative humidity 95–97%",
+      "Rainy season and cloudy weather during flowering"
+    ],
+    "cultural": [
+      "Remove infected leaves and twigs",
+      "Avoid contact with diseased fruits during storage",
+      "Use clean storage practices"
+    ],
+    "chemicals": [
+      {
+        "name": "Pseudomonas fluorescens",
+        "dosage": "5 g/L spray at 3 week intervals"
+      },
+      {
+        "name": "Benomyl",
+        "dosage": "500 ppm dip before storage"
+      },
+      {
+        "name": "Thiobendazole",
+        "dosage": "1000 ppm dip"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Powdery Mildew",
+    "causal": "Oidium mangiferae",
+    "symptoms": [
+      "White powdery fungal growth on leaves",
+      "Powdery growth on panicles and flowers",
+      "Young fruits covered with powdery coating",
+      "Premature flower and fruit drop",
+      "Reduced fruit set"
+    ],
+    "conditions": [
+      "Cool nights with mist or rain during flowering",
+      "High humidity",
+      "Cloudy weather"
+    ],
+    "cultural": [
+      "Maintain orchard hygiene",
+      "Remove infected plant parts"
+    ],
+    "chemicals": [
+      {
+        "name": "Wettable sulphur pesticide",
+        "dosage": "0.2%"
+      },
+      {
+        "name": "Carbendazim pesticide",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Tridemorph pesticide",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Karathane pesticide",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Mango Malformation",
+    "causal": "Fusarium moniliforme var. subglutinans",
+    "symptoms": [
+      "Bunchy top appearance in seedlings",
+      "Short and thickened shoots",
+      "Vegetative branches with short internodes",
+      "Malformed inflorescence",
+      "Witches broom appearance",
+      "Panicles dry up and turn black"
+    ],
+    "conditions": [],
+    "cultural": [
+      "Destroy diseased plants",
+      "Use disease-free planting material",
+      "Prune diseased parts 15–20 cm below infected area"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Captafol",
+        "dosage": "0.2%"
+      },
+      {
+        "name": "NAA",
+        "dosage": "100–200 ppm spray"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Stem End Rot",
+    "causal": "Diplodia natalensis",
+    "symptoms": [
+      "Dark patch around fruit pedicel",
+      "Circular black patch enlarges rapidly",
+      "Fruit becomes completely black",
+      "Fruit pulp becomes brown and soft"
+    ],
+    "conditions": [
+      "Humid atmosphere",
+      "Spread through rain"
+    ],
+    "cultural": [
+      "Prune infected twigs",
+      "Destroy diseased plant parts"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Thiophanate Methyl",
+        "dosage": "0.1%"
+      },
+      {
+        "name": "Chlorothalonil",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Red Rust",
+    "causal": "Cephaleuros virescens",
+    "symptoms": [
+      "Rusty circular spots on leaves",
+      "Spots slightly elevated",
+      "Spots merge to form irregular lesions",
+      "Creamy white velvety surface after spores fall"
+    ],
+    "conditions": [],
+    "cultural": [
+      "Remove infected leaves and twigs"
+    ],
+    "chemicals": [
+      {
+        "name": "Bordeaux mixture",
+        "dosage": "0.6%"
+      },
+      {
+        "name": "Copper oxychloride",
+        "dosage": "0.25%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Grey Blight",
+    "causal": "Pestalotia mangiferae",
+    "symptoms": [
+      "Brown spots on leaf margins",
+      "Spots enlarge and become dark brown",
+      "Black dots appear on spots",
+      "Severe infection during monsoon"
+    ],
+    "conditions": [
+      "Temperature 20–25°C",
+      "High humidity",
+      "Monsoon season"
+    ],
+    "cultural": [
+      "Remove infected plant parts"
+    ],
+    "chemicals": [
+      {
+        "name": "Copper oxychloride pesticide",
+        "dosage": "0.25%"
+      },
+      {
+        "name": "Mancozeb pesticide",
+        "dosage": "0.25%"
+      },
+      {
+        "name": "Bordeaux mixture pesticide",
+        "dosage": "1%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Sooty Mould",
+    "causal": "Capnodium mangiferae",
+    "symptoms": [
+      "Black fungal coating on leaf surface",
+      "Growth occurs on sugary secretions from insects",
+      "Reduces photosynthesis"
+    ],
+    "conditions": [
+      "Presence of honeydew from insects",
+      "Infestation of aphids, jassids and scale insects"
+    ],
+    "cultural": [
+      "Control sap sucking insects"
+    ],
+    "chemicals": [
+      {
+        "name": "Monocrotophos",
+        "dosage": ""
+      },
+      {
+        "name": "Methyl demeton",
+        "dosage": ""
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Blast",
+    "causal": "Magnaporthe grisea",
+    "symptoms": [
+      "Spindle shaped spots with dark brown margin and grey center on leaves",
+      "Spots may have yellow halo",
+      "Lesions coalesce causing drying of foliage",
+      "Node infection causes black lesions and node breakage",
+      "Neck infection causes black brittle panicle neck and chaffy grains"
+    ],
+    "conditions": [
+      "Intermittent drizzle",
+      "Cloudy weather",
+      "High humidity (93-99%)",
+      "Low night temperature (15-20°C)",
+      "Excess nitrogen fertilization"
+    ],
+    "cultural": [
+      "Remove collateral weed hosts",
+      "Use disease free seedlings",
+      "Avoid excess nitrogen",
+      "Apply nitrogen in split doses",
+      "Use resistant variety CO 47"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim 50WP",
+        "dosage": "500 g/ha"
+      },
+      {
+        "name": "Tricyclozole 75WP",
+        "dosage": "500 g/ha"
+      },
+      {
+        "name": "Metominostrobin 20SC",
+        "dosage": "500 ml/ha"
+      },
+      {
+        "name": "Azoxystrobin 25SC",
+        "dosage": "500 ml/ha"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Brown Leaf Spot",
+    "causal": "Helminthosporium oryzae (Drechslera oryzae)",
+    "symptoms": [
+      "Rectangular or oval brown spots resembling sesame seed",
+      "Spots appear on leaves, sheath, glumes and grains",
+      "Grain discoloration occurs"
+    ],
+    "conditions": [
+      "Temperature 25-30°C",
+      "Relative humidity above 80%",
+      "Excess nitrogen"
+    ],
+    "cultural": [],
+    "chemicals": [
+      {
+        "name": "Metominostrobin",
+        "dosage": "500 ml/ha"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Sheath Rot",
+    "causal": "Sarocladium oryzae",
+    "symptoms": [
+      "Dark brown or black patches on uppermost leaf sheath",
+      "Panicle fails to emerge fully",
+      "Glumes discolored",
+      "White powdery fungal growth inside sheath",
+      "Young panicles may not emerge"
+    ],
+    "conditions": [
+      "Closer planting",
+      "High nitrogen fertilization",
+      "High humidity",
+      "Temperature around 25-30°C"
+    ],
+    "cultural": [
+      "Apply gypsum 500 kg/ha",
+      "Use botanical sprays like neem oil"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "500 g/ha"
+      },
+      {
+        "name": "Metominostrobin",
+        "dosage": "500 ml/ha"
+      },
+      {
+        "name": "Hexaconazole",
+        "dosage": "100 mg/l"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Blast",
+    "causal": "Magnaporthe grisea",
+    "symptoms": [
+      "Spindle shaped lesions with grey center and brown margins on leaves",
+      "Lesions enlarge and coalesce causing drying of leaves",
+      "Neck infection causes blackening and breakage of panicle neck",
+      "Panicles become chaffy"
+    ],
+    "conditions": [
+      "High humidity (93-99%)",
+      "Low night temperature (15-20°C)",
+      "Cloudy weather",
+      "Excess nitrogen fertilization"
+    ],
+    "cultural": [
+      "Use disease free seeds",
+      "Avoid excess nitrogen fertilizer",
+      "Apply nitrogen in split doses",
+      "Use resistant varieties"
+    ],
+    "chemicals": [
+      {
+        "name": "Tricyclozole 75WP",
+        "dosage": "500 g/ha"
+      },
+      {
+        "name": "Carbendazim 50WP",
+        "dosage": "500 g/ha"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Brown spot",
+    "causal": "Drechslera oryzae",
+    "symptoms": [
+      "Brown oval or circular spots on leaves",
+      "Spots resemble sesame seed shape",
+      "Spots also appear on grains and glumes",
+      "Grain discoloration occurs"
+    ],
+    "conditions": [
+      "Temperature 25-30°C",
+      "Relative humidity above 80%",
+      "Nutrient deficiency",
+      "Excess nitrogen"
+    ],
+    "cultural": [
+      "Use balanced fertilization",
+      "Use disease free seeds"
+    ],
+    "chemicals": [
+      {
+        "name": "Metominostrobin",
+        "dosage": "500 ml/ha"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Sheath rot",
+    "causal": "Sarocladium oryzae",
+    "symptoms": [
+      "Oblong brown lesions on upper leaf sheath",
+      "Panicle emergence becomes difficult",
+      "Glumes get discolored",
+      "White fungal growth may appear inside sheath"
+    ],
+    "conditions": [
+      "High humidity",
+      "Closer planting",
+      "High nitrogen fertilization"
+    ],
+    "cultural": [
+      "Avoid dense planting",
+      "Apply gypsum"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "500 g/ha"
+      },
+      {
+        "name": "Hexaconazole",
+        "dosage": "1 ml/l"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Sheath blight",
+    "causal": "Rhizoctonia solani",
+    "symptoms": [
+      "Greenish grey lesions on leaf sheath",
+      "Lesions enlarge and spread to leaves",
+      "Plants lodge in severe infection"
+    ],
+    "conditions": [
+      "High humidity",
+      "Close spacing",
+      "High nitrogen fertilization"
+    ],
+    "cultural": [
+      "Avoid dense planting",
+      "Maintain proper spacing"
+    ],
+    "chemicals": [
+      {
+        "name": "Validamycin",
+        "dosage": "2 ml/l"
+      },
+      {
+        "name": "Hexaconazole",
+        "dosage": "1 ml/l"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Stem rot",
+    "causal": "Sclerotium oryzae",
+    "symptoms": [
+      "Black lesions on outer leaf sheath",
+      "Stem becomes weak and plants lodge",
+      "Small black sclerotia appear inside stem"
+    ],
+    "conditions": [
+      "High humidity",
+      "Continuous flooding",
+      "Presence of crop residues"
+    ],
+    "cultural": [
+      "Remove crop residues",
+      "Maintain field sanitation"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "500 g/ha"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "False smut",
+    "causal": "Ustilaginoidea virens",
+    "symptoms": [
+      "Few grains in panicle replaced by green velvety balls",
+      "Balls later turn yellow and orange",
+      "Infected grains enlarge abnormally"
+    ],
+    "conditions": [
+      "High humidity",
+      "Cloudy weather during flowering"
+    ],
+    "cultural": [
+      "Use disease free seeds",
+      "Avoid excess nitrogen"
+    ],
+    "chemicals": [
+      {
+        "name": "Propiconazole",
+        "dosage": "1 ml/l"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Oodubathi disease",
+    "causal": "Ustilaginoidea virens (associated fungal infection)",
+    "symptoms": [
+      "Panicle produces long cylindrical fungal structures",
+      "Panicle emits smoky spores when disturbed"
+    ],
+    "conditions": [
+      "High humidity",
+      "Cool weather during panicle emergence"
+    ],
+    "cultural": [
+      "Remove infected panicles",
+      "Maintain field sanitation"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "500 g/ha"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Grain discoloration",
+    "causal": "Complex of fungi including Helminthosporium, Curvularia, Fusarium",
+    "symptoms": [
+      "Brown or black discoloration on grains",
+      "Grains appear spotted",
+      "Reduced grain quality"
+    ],
+    "conditions": [
+      "High humidity",
+      "Frequent rainfall during grain maturity"
+    ],
+    "cultural": [
+      "Use clean seeds",
+      "Harvest at proper maturity"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "1 g/l"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Bacterial leaf blight",
+    "causal": "Xanthomonas oryzae pv. oryzae",
+    "symptoms": [
+      "Yellowing of leaf tips",
+      "Lesions spread downward along margins",
+      "Leaves dry up in severe infection"
+    ],
+    "conditions": [
+      "High humidity",
+      "Heavy rainfall",
+      "Wind injury"
+    ],
+    "cultural": [
+      "Use resistant varieties",
+      "Avoid excess nitrogen"
+    ],
+    "chemicals": [
+      {
+        "name": "Streptomycin sulphate",
+        "dosage": "100 ppm"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Rice tungro disease",
+    "causal": "Rice tungro virus",
+    "symptoms": [
+      "Yellow or orange discoloration of leaves",
+      "Stunted plant growth",
+      "Reduced tillering"
+    ],
+    "conditions": [
+      "Presence of green leafhopper vector",
+      "Warm humid conditions"
+    ],
+    "cultural": [
+      "Remove infected plants",
+      "Control insect vectors"
+    ],
+    "chemicals": [
+      {
+        "name": "Imidacloprid",
+        "dosage": "0.5 ml/l"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Rice yellow dwarf",
+    "causal": "Phytoplasma",
+    "symptoms": [
+      "Severe stunting",
+      "Leaves become pale yellow",
+      "Plants fail to produce panicles"
+    ],
+    "conditions": [
+      "Presence of leafhopper vectors",
+      "Warm humid weather"
+    ],
+    "cultural": [
+      "Remove infected plants",
+      "Control insect vectors"
+    ],
+    "chemicals": [
+      {
+        "name": "Imidacloprid",
+        "dosage": "0.5 ml/l"
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "disease": "Downy mildew",
+    "causal": "Peronosclerospora sorghi",
+    "symptoms": [
+      "Chlorotic yellow stripes appear on leaves",
+      "White downy fungal growth on the lower surface of leaves",
+      "Leaves become narrow and shredded",
+      "Plants show stunted growth"
+    ],
+    "conditions": [
+      "High humidity",
+      "Cool temperature around 20-25°C",
+      "Continuous rainfall",
+      "Cloudy weather"
+    ],
+    "cultural": [
+      "Use resistant hybrids",
+      "Remove and destroy infected plants",
+      "Practice crop rotation",
+      "Use disease free seeds"
+    ],
+    "chemicals": [
+      {
+        "name": "Metalaxyl",
+        "dosage": "2 g/kg seed"
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "disease": "Rust",
+    "causal": "Puccinia sorghi",
+    "symptoms": [
+      "Small reddish brown pustules appear on both surfaces of leaves",
+      "Pustules rupture releasing rust spores",
+      "Severe infection causes drying of leaves"
+    ],
+    "conditions": [
+      "Moderate temperatures",
+      "High humidity",
+      "Dense crop canopy"
+    ],
+    "cultural": [
+      "Grow resistant varieties",
+      "Maintain proper plant spacing",
+      "Remove infected plant debris"
+    ],
+    "chemicals": [
+      {
+        "name": "Propiconazole",
+        "dosage": "1 ml/l"
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "disease": "Leaf blight",
+    "causal": "Helminthosporium maydis",
+    "symptoms": [
+      "Long elliptical greyish lesions on leaves",
+      "Lesions enlarge and turn brown",
+      "Leaves dry prematurely in severe infection"
+    ],
+    "conditions": [
+      "High humidity",
+      "Temperature around 25-30°C",
+      "Frequent rainfall"
+    ],
+    "cultural": [
+      "Use resistant hybrids",
+      "Destroy infected crop residues",
+      "Maintain proper field sanitation"
+    ],
+    "chemicals": [
+      {
+        "name": "Mancozeb",
+        "dosage": "2 g/l"
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "disease": "Charcoal rot",
+    "causal": "Macrophomina phaseolina",
+    "symptoms": [
+      "Lower stem becomes weak and brittle",
+      "Stem shows black microsclerotia inside tissues",
+      "Plants dry prematurely"
+    ],
+    "conditions": [
+      "High temperature",
+      "Drought stress",
+      "Low soil moisture"
+    ],
+    "cultural": [
+      "Maintain adequate soil moisture",
+      "Practice crop rotation",
+      "Remove infected crop residues"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "2 g/kg seed"
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "disease": "Bacterial stalk rot",
+    "causal": "Erwinia chrysanthemi",
+    "symptoms": [
+      "Water soaked lesions on stem",
+      "Stem tissues become soft and rotten",
+      "Foul smell from infected tissues",
+      "Plants lodge and collapse"
+    ],
+    "conditions": [
+      "High humidity",
+      "High temperature",
+      "Water logging conditions"
+    ],
+    "cultural": [
+      "Ensure proper field drainage",
+      "Remove infected plants",
+      "Avoid mechanical injury to plants"
+    ],
+    "chemicals": [
+      {
+        "name": "Streptomycin sulphate",
+        "dosage": "100 ppm"
+      }
+    ]
+  },
+  {
+    "crop": "Bean",
+    "disease": "Angular Leaf Spot",
+    "causal": "Pseudocercospora griseola",
+    "symptoms": [
+      "Angular brown spots on leaves",
+      "Spots limited by veins",
+      "Yellowing and leaf drop"
+    ],
+    "conditions": [
+      "High humidity",
+      "Warm temperature (20-28°C)",
+      "Rain splash spread"
+    ],
+    "cultural": [
+      "Use disease-free seeds",
+      "Remove infected debris",
+      "Crop rotation"
+    ],
+    "chemicals": [
+      {
+        "name": "Mancozeb pesticide",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Bean",
+    "disease": "Rust",
+    "causal": "Uromyces appendiculatus",
+    "symptoms": [
+      "Orange pustules on leaves",
+      "Leaf drying and drop"
+    ],
+    "conditions": [
+      "Cool temperature",
+      "High humidity"
+    ],
+    "cultural": [
+      "Remove infected plants",
+      "Improve air circulation"
+    ],
+    "chemicals": [
+      {
+        "name": "Chlorothalonil pesticide",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Corn",
+    "disease": "Blight",
+    "causal": "Exserohilum turcicum",
+    "symptoms": [
+      "Long gray-green lesions",
+      "Leaf drying"
+    ],
+    "conditions": [
+      "Cool moist weather"
+    ],
+    "cultural": [
+      "Resistant varieties",
+      "Crop rotation"
+    ],
+    "chemicals": [
+      {
+        "name": "Mancozeb",
+        "dosage": "0.25%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Bacterial Canker",
+    "causal": "Xanthomonas campestris",
+    "symptoms": [
+      "Cracks in bark",
+      "Gummosis",
+      "Leaf spots"
+    ],
+    "conditions": [
+      "Rainy season",
+      "High humidity"
+    ],
+    "cultural": [
+      "Prune infected branches",
+      "Avoid injury to plants"
+    ],
+    "chemicals": [
+      {
+        "name": "Copper oxychloride",
+        "dosage": "0.3%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Powdery Mildew",
+    "causal": "Oidium mangiferae",
+    "symptoms": [
+      "White powder on leaves",
+      "Flower drop"
+    ],
+    "conditions": [
+      "Dry weather with humidity"
+    ],
+    "cultural": [
+      "Proper spacing",
+      "Prune dense canopy"
+    ],
+    "chemicals": [
+      {
+        "name": "Sulfur",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "causal": "Phytophthora infestans",
+    "symptoms": [
+      "Dark lesions on leaves",
+      "White mold underside",
+      "Tuber rot"
+    ],
+    "conditions": [
+      "Cool wet weather"
+    ],
+    "cultural": [
+      "Use resistant varieties",
+      "Avoid overhead irrigation"
+    ],
+    "chemicals": [
+      {
+        "name": "Metalaxyl",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Bacterial Leaf Blight",
+    "causal": "Xanthomonas oryzae",
+    "symptoms": [
+      "Yellow leaf margins",
+      "Leaf drying"
+    ],
+    "conditions": [
+      "High humidity",
+      "Heavy rainfall"
+    ],
+    "cultural": [
+      "Use resistant varieties",
+      "Avoid excess nitrogen"
+    ],
+    "chemicals": [
+      {
+        "name": "Streptomycin",
+        "dosage": "0.01%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "causal": "Alternaria solani",
+    "symptoms": [
+      "Concentric rings on leaves",
+      "Yellowing",
+      "Leaf drop"
+    ],
+    "conditions": [
+      "Warm humid conditions"
+    ],
+    "cultural": [
+      "Crop rotation",
+      "Remove debris"
+    ],
+    "chemicals": [
+      {
+        "name": "Chlorothalonil pesticide",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Corn",
+    "disease": "Common Rust",
+    "causal": "Puccinia sorghi",
+    "symptoms": [
+      "Reddish-brown pustules on leaves",
+      "Leaf yellowing",
+      "Reduced yield"
+    ],
+    "conditions": [
+      "Cool temperatures (16-23°C)",
+      "High humidity"
+    ],
+    "cultural": [
+      "Use resistant hybrids",
+      "Crop rotation"
+    ],
+    "chemicals": [
+      {
+        "name": "Propiconazole",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Corn",
+    "disease": "Gray Leaf Spot",
+    "causal": "Cercospora zeae-maydis",
+    "symptoms": [
+      "Rectangular gray lesions",
+      "Lesions parallel to veins",
+      "Leaf blight"
+    ],
+    "conditions": [
+      "Warm humid climate",
+      "Continuous corn cultivation"
+    ],
+    "cultural": [
+      "Crop rotation",
+      "Field sanitation"
+    ],
+    "chemicals": [
+      {
+        "name": "Azoxystrobin",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Die Back",
+    "causal": "Lasiodiplodia theobromae",
+    "symptoms": [
+      "Drying of twigs from tip",
+      "Gum exudation",
+      "Branch death"
+    ],
+    "conditions": [
+      "High humidity",
+      "Poor orchard management"
+    ],
+    "cultural": [
+      "Prune affected branches",
+      "Apply Bordeaux paste"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim pesticides",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Gall Midge",
+    "causal": "Procontarinia matteiana",
+    "symptoms": [
+      "Leaf curling",
+      "Gall formation",
+      "Distorted leaves"
+    ],
+    "conditions": [
+      "Humid climate",
+      "New leaf flush season"
+    ],
+    "cultural": [
+      "Remove affected leaves",
+      "Field sanitation"
+    ],
+    "chemicals": [
+      {
+        "name": "Dimethoate",
+        "dosage": "0.05%"
+      }
+    ]
+  },
+  {
+    "crop": "Mango",
+    "disease": "Sooty Mould",
+    "causal": "Capnodium mangiferae",
+    "symptoms": [
+      "Black soot-like coating on leaves",
+      "Reduced photosynthesis"
+    ],
+    "conditions": [
+      "Presence of honeydew insects",
+      "Humid conditions"
+    ],
+    "cultural": [
+      "Control insects",
+      "Wash leaves"
+    ],
+    "chemicals": [
+      {
+        "name": "Neem oil",
+        "dosage": "2%"
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "disease": "Bacterial Wilt",
+    "causal": "Ralstonia solanacearum",
+    "symptoms": [
+      "Wilting of plants",
+      "Brown vascular tissues"
+    ],
+    "conditions": [
+      "Warm wet soils"
+    ],
+    "cultural": [
+      "Use disease-free seeds",
+      "Crop rotation"
+    ],
+    "chemicals": []
+  },
+  {
+    "crop": "Potato",
+    "disease": "Virus",
+    "causal": "Potato Virus Y",
+    "symptoms": [
+      "Mosaic patterns",
+      "Leaf distortion"
+    ],
+    "conditions": [
+      "Vector insects like aphids"
+    ],
+    "cultural": [
+      "Use certified seeds",
+      "Control aphids"
+    ],
+    "chemicals": []
+  },
+  {
+    "crop": "Potato",
+    "disease": "Nematode",
+    "causal": "Globodera spp.",
+    "symptoms": [
+      "Stunted growth",
+      "Yellowing",
+      "Root cysts"
+    ],
+    "conditions": [
+      "Infested soil"
+    ],
+    "cultural": [
+      "Crop rotation",
+      "Soil solarization"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbofuran",
+        "dosage": "as recommended"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Brown Spot",
+    "causal": "Bipolaris oryzae",
+    "symptoms": [
+      "Brown circular spots",
+      "Leaf drying"
+    ],
+    "conditions": [
+      "Nutrient deficiency",
+      "High humidity"
+    ],
+    "cultural": [
+      "Balanced fertilization",
+      "Use resistant varieties"
+    ],
+    "chemicals": [
+      {
+        "name": "Mancozeb",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Leaf Blast",
+    "causal": "Magnaporthe oryzae",
+    "symptoms": [
+      "Diamond-shaped lesions",
+      "Leaf drying"
+    ],
+    "conditions": [
+      "Cool humid conditions"
+    ],
+    "cultural": [
+      "Avoid excess nitrogen",
+      "Proper spacing"
+    ],
+    "chemicals": [
+      {
+        "name": "Tricyclazole",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "causal": "Phytophthora infestans",
+    "symptoms": [
+      "Dark water-soaked lesions",
+      "White fungal growth"
+    ],
+    "conditions": [
+      "Cool wet weather"
+    ],
+    "cultural": [
+      "Remove infected plants",
+      "Avoid overhead watering"
+    ],
+    "chemicals": [
+      {
+        "name": "Metalaxyl pesticide",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Leaf Scald",
+    "causal": "Microdochium oryzae",
+    "symptoms": [
+      "Irregular lesions with gray centers",
+      "Reddish-brown margins",
+      "Leaf drying"
+    ],
+    "conditions": [
+      "High humidity",
+      "Dense crop canopy"
+    ],
+    "cultural": [
+      "Proper spacing",
+      "Field sanitation"
+    ],
+    "chemicals": [
+      {
+        "name": "Carbendazim",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Narrow Brown Spot",
+    "causal": "Cercospora oryzae",
+    "symptoms": [
+      "Narrow brown streaks",
+      "Leaf yellowing"
+    ],
+    "conditions": [
+      "High humidity",
+      "Poor nutrition"
+    ],
+    "cultural": [
+      "Balanced fertilization",
+      "Use resistant varieties"
+    ],
+    "chemicals": [
+      {
+        "name": "Mancozeb",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Neck Blast",
+    "causal": "Magnaporthe oryzae",
+    "symptoms": [
+      "Neck rot",
+      "Panicle drying",
+      "Empty grains"
+    ],
+    "conditions": [
+      "Cool humid climate"
+    ],
+    "cultural": [
+      "Avoid excess nitrogen",
+      "Timely planting"
+    ],
+    "chemicals": [
+      {
+        "name": "Tricyclazole",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Rice Hispa",
+    "causal": "Dicladispa armigera",
+    "symptoms": [
+      "White streaks on leaves",
+      "Leaf scraping damage"
+    ],
+    "conditions": [
+      "Warm humid conditions"
+    ],
+    "cultural": [
+      "Remove affected leaves",
+      "Maintain field hygiene"
+    ],
+    "chemicals": [
+      {
+        "name": "Chlorpyrifos",
+        "dosage": "0.05%"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Sheath Blight",
+    "causal": "Rhizoctonia solani",
+    "symptoms": [
+      "Oval lesions on leaf sheath",
+      "Plant lodging"
+    ],
+    "conditions": [
+      "High nitrogen levels",
+      "Dense planting"
+    ],
+    "cultural": [
+      "Reduce plant density",
+      "Balanced fertilizer use"
+    ],
+    "chemicals": [
+      {
+        "name": "Validamycin",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "disease": "Tungro",
+    "causal": "Rice Tungro Virus",
+    "symptoms": [
+      "Yellow-orange discoloration",
+      "Stunted growth"
+    ],
+    "conditions": [
+      "Presence of leafhopper vectors"
+    ],
+    "cultural": [
+      "Use resistant varieties",
+      "Control vectors"
+    ],
+    "chemicals": []
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Bacterial Spot",
+    "causal": "Xanthomonas spp.",
+    "symptoms": [
+      "Small dark spots on leaves",
+      "Leaf yellowing"
+    ],
+    "conditions": [
+      "Warm wet conditions"
+    ],
+    "cultural": [
+      "Use disease-free seeds",
+      "Avoid overhead irrigation"
+    ],
+    "chemicals": [
+      {
+        "name": "Copper fungicide pesticide",
+        "dosage": "as recommended"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Leaf Mold",
+    "causal": "Cladosporium fulvum",
+    "symptoms": [
+      "Yellow patches on upper leaf",
+      "Olive mold underside"
+    ],
+    "conditions": [
+      "High humidity",
+      "Poor ventilation"
+    ],
+    "cultural": [
+      "Improve ventilation",
+      "Reduce humidity"
+    ],
+    "chemicals": [
+      {
+        "name": "Chlorothalonil pesticide",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Septoria Leaf Spot",
+    "causal": "Septoria lycopersici",
+    "symptoms": [
+      "Small circular spots",
+      "Gray center with dark border"
+    ],
+    "conditions": [
+      "Wet weather"
+    ],
+    "cultural": [
+      "Remove infected leaves",
+      "Crop rotation"
+    ],
+    "chemicals": [
+      {
+        "name": "Mancozeb pesticide",
+        "dosage": "0.2%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Spider Mites",
+    "causal": "Tetranychus urticae",
+    "symptoms": [
+      "Yellow speckling",
+      "Webbing on leaves"
+    ],
+    "conditions": [
+      "Hot dry weather"
+    ],
+    "cultural": [
+      "Spray water to reduce mites",
+      "Remove infected leaves"
+    ],
+    "chemicals": [
+      {
+        "name": "Abamectin pesticide",
+        "dosage": "0.05%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Target Spot",
+    "causal": "Corynespora cassiicola",
+    "symptoms": [
+      "Circular spots with rings",
+      "Leaf drop"
+    ],
+    "conditions": [
+      "Warm humid climate"
+    ],
+    "cultural": [
+      "Crop rotation",
+      "Field sanitation"
+    ],
+    "chemicals": [
+      {
+        "name": "Azoxystrobin pesticide",
+        "dosage": "0.1%"
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Tomato Mosaic Virus",
+    "causal": "ToMV",
+    "symptoms": [
+      "Mosaic leaf pattern",
+      "Leaf curling"
+    ],
+    "conditions": [
+      "Mechanical transmission"
+    ],
+    "cultural": [
+      "Use resistant seeds",
+      "Sanitize tools"
+    ],
+    "chemicals": []
+  },
+  {
+    "crop": "Tomato",
+    "disease": "Tomato Yellow Leaf Curl Virus",
+    "causal": "Begomovirus",
+    "symptoms": [
+      "Yellowing leaves",
+      "Upward curling",
+      "Stunted growth"
+    ],
+    "conditions": [
+      "Whitefly infestation"
+    ],
+    "cultural": [
+      "Control whiteflies",
+      "Remove infected plants"
+    ],
+    "chemicals": [
+      {
+        "name": "Imidacloprid pesticide",
+        "dosage": "0.05%"
+      }
+    ]
+  }
+]

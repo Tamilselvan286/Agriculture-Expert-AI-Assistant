@@ -1,0 +1,28 @@
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Credentials
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Large Model files (to be downloaded dynamically)
+model/*.keras
+model/*.h5
+
+# Local system artifacts
+.system_generated/
+scratch/
+task.md
+implementation_plan.md
+walkthrough.md

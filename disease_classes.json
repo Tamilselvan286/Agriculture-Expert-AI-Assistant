@@ -1,0 +1,310 @@
+{
+  "bean_angular_leaf_spot": {
+    "crop": "Bean",
+    "disease": "Angular Leaf Spot",
+    "severity": "moderate",
+    "emoji": "🫘",
+    "desc": "Bacterial disease causing angular lesions bounded by leaf veins."
+  },
+  "bean_bean_rust": {
+    "crop": "Bean",
+    "disease": "Bean Rust",
+    "severity": "moderate",
+    "emoji": "🫘",
+    "desc": "Fungal rust causing orange-red pustules on leaf undersides."
+  },
+  "bean_healthy": {
+    "crop": "Bean",
+    "disease": "Healthy",
+    "severity": "healthy",
+    "emoji": "✅",
+    "desc": "Plant appears healthy with no visible disease symptoms."
+  },
+  "corn_blight": {
+    "crop": "Corn",
+    "disease": "Corn Blight",
+    "severity": "severe",
+    "emoji": "🌽",
+    "desc": "Fungal disease causing long tan lesions with wavy margins."
+  },
+  "corn_common_rust": {
+    "crop": "Corn",
+    "disease": "Common Rust",
+    "severity": "moderate",
+    "emoji": "🌽",
+    "desc": "Powdery orange-brown pustules scattered on both leaf surfaces."
+  },
+  "corn_gray_leaf_spot": {
+    "crop": "Corn",
+    "disease": "Gray Leaf Spot",
+    "severity": "moderate",
+    "emoji": "🌽",
+    "desc": "Rectangular gray lesions running parallel to leaf veins."
+  },
+  "corn_healthy": {
+    "crop": "Corn",
+    "disease": "Healthy",
+    "severity": "healthy",
+    "emoji": "✅",
+    "desc": "Plant appears healthy with no visible disease symptoms."
+  },
+  "mango_anthracnose": {
+    "crop": "Mango",
+    "disease": "Anthracnose",
+    "severity": "severe",
+    "emoji": "🥭",
+    "desc": "Fungal disease causing dark spots on leaves, flowers, and fruits."
+  },
+  "mango_bacterial_canker": {
+    "crop": "Mango",
+    "disease": "Bacterial Canker",
+    "severity": "severe",
+    "emoji": "🥭",
+    "desc": "Water-soaked angular lesions that turn brown and crack."
+  },
+  "mango_cutting_weevil": {
+    "crop": "Mango",
+    "disease": "Cutting Weevil",
+    "severity": "moderate",
+    "emoji": "🥭",
+    "desc": "Pest damage causing characteristic cutting patterns in young shoots."
+  },
+  "mango_die_back": {
+    "crop": "Mango",
+    "disease": "Die Back",
+    "severity": "severe",
+    "emoji": "🥭",
+    "desc": "Fungal infection causing progressive death from shoot tips downward."
+  },
+  "mango_gall_midge": {
+    "crop": "Mango",
+    "disease": "Gall Midge",
+    "severity": "moderate",
+    "emoji": "🥭",
+    "desc": "Insect pest causing leaf curling and gall formation."
+  },
+  "mango_healthy": {
+    "crop": "Mango",
+    "disease": "Healthy",
+    "severity": "healthy",
+    "emoji": "✅",
+    "desc": "Plant appears healthy with no visible disease symptoms."
+  },
+  "mango_powdery_mildew": {
+    "crop": "Mango",
+    "disease": "Powdery Mildew",
+    "severity": "moderate",
+    "emoji": "🥭",
+    "desc": "White powdery fungal coating on young leaves and flowers."
+  },
+  "mango_sooty_mould": {
+    "crop": "Mango",
+    "disease": "Sooty Mould",
+    "severity": "mild",
+    "emoji": "🥭",
+    "desc": "Black sooty coating on leaves caused by honeydew-secreting insects."
+  },
+  "non_leaf": {
+    "crop": "—",
+    "disease": "Not a Leaf",
+    "severity": "na",
+    "emoji": "❌",
+    "desc": "Image does not appear to contain a plant leaf."
+  },
+  "potato_bacteria": {
+    "crop": "Potato",
+    "disease": "Bacterial Wilt",
+    "severity": "severe",
+    "emoji": "🥔",
+    "desc": "Bacterial infection causing wilting and vascular browning."
+  },
+  "potato_fungi": {
+    "crop": "Potato",
+    "disease": "Fungal Infection",
+    "severity": "moderate",
+    "emoji": "🥔",
+    "desc": "General fungal lesions and blight symptoms on foliage."
+  },
+  "potato_healthy": {
+    "crop": "Potato",
+    "disease": "Healthy",
+    "severity": "healthy",
+    "emoji": "✅",
+    "desc": "Plant appears healthy with no visible disease symptoms."
+  },
+  "potato_nematode": {
+    "crop": "Potato",
+    "disease": "Nematode Damage",
+    "severity": "severe",
+    "emoji": "🥔",
+    "desc": "Root-knot nematodes causing stunting and yellowing."
+  },
+  "potato_pest": {
+    "crop": "Potato",
+    "disease": "Pest Damage",
+    "severity": "moderate",
+    "emoji": "🥔",
+    "desc": "Physical damage from insects, beetles or other pests."
+  },
+  "potato_phytopthora": {
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "severity": "severe",
+    "emoji": "🥔",
+    "desc": "Phytophthora infestans causing dark water-soaked lesions."
+  },
+  "potato_virus": {
+    "crop": "Potato",
+    "disease": "Viral Infection",
+    "severity": "severe",
+    "emoji": "🥔",
+    "desc": "Mosaic, yellowing or leaf roll symptoms from viral pathogens."
+  },
+  "rice_bacterial_leaf_blight": {
+    "crop": "Rice",
+    "disease": "Bacterial Leaf Blight",
+    "severity": "severe",
+    "emoji": "🌾",
+    "desc": "Xanthomonas oryzae causing water-soaked to yellow-white lesions."
+  },
+  "rice_brown_spot": {
+    "crop": "Rice",
+    "disease": "Brown Spot",
+    "severity": "moderate",
+    "emoji": "🌾",
+    "desc": "Oval brown lesions with yellow halos on leaves."
+  },
+  "rice_healthy": {
+    "crop": "Rice",
+    "disease": "Healthy",
+    "severity": "healthy",
+    "emoji": "✅",
+    "desc": "Plant appears healthy with no visible disease symptoms."
+  },
+  "rice_leaf_blast": {
+    "crop": "Rice",
+    "disease": "Leaf Blast",
+    "severity": "severe",
+    "emoji": "🌾",
+    "desc": "Diamond-shaped gray lesions with brown borders from Magnaporthe."
+  },
+  "rice_leaf_scald": {
+    "crop": "Rice",
+    "disease": "Leaf Scald",
+    "severity": "moderate",
+    "emoji": "🌾",
+    "desc": "Irregular water-soaked lesions with zigzag margins."
+  },
+  "rice_narrow_brown_spot": {
+    "crop": "Rice",
+    "disease": "Narrow Brown Spot",
+    "severity": "mild",
+    "emoji": "🌾",
+    "desc": "Short linear brown streaks on leaf blades."
+  },
+  "rice_neck_blast": {
+    "crop": "Rice",
+    "disease": "Neck Blast",
+    "severity": "severe",
+    "emoji": "🌾",
+    "desc": "Magnaporthe blast at panicle neck causing complete yield loss."
+  },
+  "rice_rice_hispa": {
+    "crop": "Rice",
+    "disease": "Rice Hispa",
+    "severity": "moderate",
+    "emoji": "🌾",
+    "desc": "Leaf miner beetle causing white streaks and skeletonized leaves."
+  },
+  "rice_sheath_blight": {
+    "crop": "Rice",
+    "disease": "Sheath Blight",
+    "severity": "severe",
+    "emoji": "🌾",
+    "desc": "Rhizoctonia solani causing oval lesions with gray centers."
+  },
+  "rice_tungro": {
+    "crop": "Rice",
+    "disease": "Tungro Virus",
+    "severity": "severe",
+    "emoji": "🌾",
+    "desc": "Vector-transmitted virus causing yellowing and stunted growth."
+  },
+  "tomato_bacterial_spot": {
+    "crop": "Tomato",
+    "disease": "Bacterial Spot",
+    "severity": "moderate",
+    "emoji": "🍅",
+    "desc": "Water-soaked dark spots on leaves, stems, and fruits."
+  },
+  "tomato_early_blight": {
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "severity": "moderate",
+    "emoji": "🍅",
+    "desc": "Concentric ring 'target' lesions from Alternaria solani."
+  },
+  "tomato_healthy": {
+    "crop": "Tomato",
+    "disease": "Healthy",
+    "severity": "healthy",
+    "emoji": "✅",
+    "desc": "Plant appears healthy with no visible disease symptoms."
+  },
+  "tomato_late_blight": {
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "severity": "severe",
+    "emoji": "🍅",
+    "desc": "Phytophthora infestans causing water-soaked oily leaf patches."
+  },
+  "tomato_leaf_mold": {
+    "crop": "Tomato",
+    "disease": "Leaf Mold",
+    "severity": "moderate",
+    "emoji": "🍅",
+    "desc": "Yellow patches above, olive-green sporulation below leaves."
+  },
+  "tomato_powdery_mildew": {
+    "crop": "Tomato",
+    "disease": "Powdery Mildew",
+    "severity": "moderate",
+    "emoji": "🍅",
+    "desc": "White powdery fungal colonies on leaf surfaces."
+  },
+  "tomato_septoria_leaf_spot": {
+    "crop": "Tomato",
+    "disease": "Septoria Leaf Spot",
+    "severity": "moderate",
+    "emoji": "🍅",
+    "desc": "Circular spots with dark borders and lighter centers."
+  },
+  "tomato_spider_mites_two_spotted_spider_mite": {
+    "crop": "Tomato",
+    "disease": "Spider Mites",
+    "severity": "moderate",
+    "emoji": "🍅",
+    "desc": "Stippled yellow leaves with fine webbing underneath."
+  },
+  "tomato_target_spot": {
+    "crop": "Tomato",
+    "disease": "Target Spot",
+    "severity": "moderate",
+    "emoji": "🍅",
+    "desc": "Concentric circular lesions from Corynespora cassiicola."
+  },
+  "tomato_tomato_mosaic_virus": {
+    "crop": "Tomato",
+    "disease": "Mosaic Virus",
+    "severity": "severe",
+    "emoji": "🍅",
+    "desc": "Light-dark green mottling pattern caused by ToMV."
+  },
+  "tomato_tomato_yellow_leaf_curl_virus": {
+    "crop": "Tomato",
+    "disease": "Yellow Leaf Curl Virus",
+    "severity": "severe",
+    "emoji": "🍅",
+    "desc": "Upward leaf curling and yellowing from whitefly-transmitted TYLCV."
+  }
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeafScan AI — Plant Disease Intelligence Platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Tip: set window.LEAFSCAN_BACKEND_URL before script.js loads if your Flask
+     API isn't on http://localhost:5000, e.g. when deploying to production:
+     <script>window.LEAFSCAN_BACKEND_URL = "https://api.yourdomain.com";</script> -->
+<header>
+  <a href="#" class="logo">
+    <div class="logo-icon">🌿</div>
+    <span class="logo-text">Leaf<span>Scan</span> AI</span>
+  </a>
+  <nav>
+    <button class="active" onclick="switchTab('diagnose',this)">🔍 Diagnose</button>
+    <button onclick="switchTab('library',this)">📚 Library</button>
+    <button onclick="switchTab('advisor',this)">🤖 AI Advisor</button>
+    <button onclick="switchTab('weather',this)">🌦️ Weather</button>
+    <button onclick="switchTab('dashboard',this)">📊 Dashboard</button>
+    <button onclick="switchTab('history',this)">🕐 History</button>
+  </nav>
+</header>
+
+<!-- ── DIAGNOSE ── -->
+<div id="page-diagnose" class="page active">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="hero-badge">🤖 AI-Powered · 43 Diseases · 7 Crops · CSV Knowledge Base</div>
+      <h1>Diagnose diseases <em>instantly</em></h1>
+      <p>Upload a leaf photo. The AI identifies the disease, matches it against a curated agricultural database, and delivers a full treatment report in seconds.</p>
+    </div>
+  </div>
+  <div class="main-content">
+    <div class="upload-grid">
+      <div>
+        <div class="upload-zone" id="upload-zone" ondragover="handleDrag(event)" ondrop="handleDrop(event)">
+          <input type="file" accept="image/*" onchange="handleFile(event)" id="file-input">
+          <span class="upload-icon">📸</span>
+          <h3>Upload Leaf Image</h3>
+          <p>Drag & drop or click to browse</p>
+          <div class="formats">
+            <span class="format-badge">JPG</span>
+            <span class="format-badge">PNG</span>
+            <span class="format-badge">JPEG</span>
+            <span class="format-badge">WebP</span>
+          </div>
+        </div>
+      </div>
+      <div class="settings-panel">
+        <h3>⚙️ Analysis Settings</h3>
+        <div class="language-row">
+    <select id="lang-select">
+        <option value="en">English</option>
+        <option value="ta">தமிழ் (Tamil)</option>
+        <option value="te">తెలుగు (Telugu)</option>
+        <option value="kn">ಕನ್ನಡ (Kannada)</option>
+    </select>
+
+    <button onclick="translatePage()" class="translate-btn">
+        🌐 Translate Page
+    </button>
+</div>
+
+<div>
+          <label>Analysis Depth</label>
+          <select id="depth-select">
+            <option value="full">Full Report (Symptoms + Treatment + Prevention)</option>
+            <option value="quick">Quick Scan (Disease name only)</option>
+            <option value="chemical">Chemical Controls Focus</option>
+          </select>
+        </div>
+        <div class="toggle-row">
+          <span class="toggle-label">🌐 Fetch live web insights</span>
+          <button class="toggle on" id="toggle-web" onclick="this.classList.toggle('on')"></button>
+        </div>
+        <div class="toggle-row">
+          <span class="toggle-label">🌦️ Include weather advice</span>
+          <button class="toggle on" id="toggle-weather" onclick="this.classList.toggle('on')"></button>
+        </div>
+        <div class="toggle-row">
+          <span class="toggle-label">🗄️ Enrich from CSV database</span>
+          <button class="toggle on" id="toggle-db" onclick="this.classList.toggle('on')"></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-box" id="preview-box">
+      <img id="preview-img" src="" alt="Uploaded leaf">
+      <div class="preview-meta">
+        <span id="preview-name">—</span>
+        <span id="preview-size">—</span>
+        <span style="margin-left:auto;color:var(--forest-light);cursor:pointer;" onclick="clearImage()">✕ Remove</span>
+      </div>
+    </div>
+
+    <button class="predict-btn" id="predict-btn" onclick="runPrediction()" disabled>
+      🔍 Analyze Leaf
+    </button>
+
+    <div class="analysis-steps" id="analysis-steps" style="display:none;">
+      <div class="section-title" style="margin-bottom:0.75rem;">🔬 Analysis in progress…</div>
+      <div class="step-item" id="step-1"><div class="step-dot">1</div> Processing image with AI vision model</div>
+      <div class="step-item" id="step-2"><div class="step-dot">2</div> Identifying disease patterns</div>
+      <div class="step-item" id="step-3"><div class="step-dot">3</div> Matching against CSV knowledge base</div>
+      <div class="step-item" id="step-4"><div class="step-dot">4</div> Fetching treatment recommendations</div>
+      <div class="step-item" id="step-5"><div class="step-dot">5</div> Generating complete report</div>
+    </div>
+
+    <div class="results-section" id="results-section"></div>
+  </div>
+</div>
+
+<!-- ── LIBRARY ── -->
+<div id="page-library" class="page">
+  <div class="main-content">
+    <h2 class="section-heading">Disease Library</h2>
+    <p class="section-sub">Browse all 43 supported plant diseases across 7 crops. Click any card to ask the AI advisor for a full report.</p>
+    <div class="stats-row">
+      <div class="stat-item"><div class="stat-value">43</div><div class="stat-label">Diseases</div></div>
+      <div class="stat-item"><div class="stat-value">7</div><div class="stat-label">Crops</div></div>
+      <div class="stat-item"><div class="stat-value">70</div><div class="stat-label">DB Records</div></div>
+      <div class="stat-item"><div class="stat-value">&lt;2s</div><div class="stat-label">Avg Analysis</div></div>
+    </div>
+    <div class="search-row">
+      <input type="text" class="search-input" placeholder="Search disease, crop, or pathogen…" oninput="filterLibrary(this.value)" id="lib-search">
+    </div>
+    <div class="crop-filter-row" id="crop-pills"></div>
+    <div class="library-grid" id="library-grid"></div>
+  </div>
+</div>
+
+<!-- ── AI ADVISOR ── -->
+<div id="page-advisor" class="page">
+  <div class="main-content">
+    <h2 class="section-heading">AI Crop Advisor</h2>
+    <p class="section-sub">Ask anything about diseases, treatments, pesticide dosages, or farming practices. Powered by Claude AI.</p>
+    <div class="two-col">
+      <div>
+        <div class="chat-area" id="chat-area">
+          <div class="msg ai">👋 Hello! I'm your AI crop advisor. Ask me about plant diseases, chemical treatments, organic alternatives, irrigation, crop management — anything agriculture-related.<br><br>I can also give you guidance in Tamil, Hindi, Telugu, or Kannada if you prefer!</div>
+        </div>
+        <div class="chat-input-row">
+          <input type="text" class="chat-input" id="chat-input" placeholder="Ask about any plant disease or treatment…" onkeydown="if(event.key==='Enter')sendChat()">
+          <button class="chat-send" onclick="sendChat()">Send →</button>
+        </div>
+        <div class="quick-chips">
+          <button class="chip" onclick="quickAsk('What are the early signs of tomato late blight and how to treat it?')">Tomato late blight</button>
+          <button class="chip" onclick="quickAsk('Best organic fungicide options for mango powdery mildew?')">Organic fungicides</button>
+          <button class="chip" onclick="quickAsk('How to prevent rice blast disease? Give me prevention and treatment steps.')">Prevent rice blast</button>
+          <button class="chip" onclick="quickAsk('Carbendazim vs Mancozeb: which is better for fungal diseases and what are the dosages?')">Carbendazim vs Mancozeb</button>
+          <button class="chip" onclick="quickAsk('What weather conditions trigger potato late blight? How does humidity affect spread?')">Weather & potato blight</button>
+        </div>
+      </div>
+      <div>
+        <div class="result-card">
+          <div class="section-title">💡 Smart Tips</div>
+          <div class="prevention-grid" style="grid-template-columns:1fr;">
+            <div class="prev-card"><span>🌅</span><span>Inspect leaves early morning when symptoms are most visible and dew aids identification</span></div>
+            <div class="prev-card"><span>📷</span><span>Take photos from multiple angles and distances for more accurate AI diagnosis</span></div>
+            <div class="prev-card"><span>🌦️</span><span>Humidity >80% combined with warm temps rapidly accelerates fungal disease spread</span></div>
+            <div class="prev-card"><span>🔄</span><span>Rotate crops annually to break pest and disease cycles in soil pathogens</span></div>
+            <div class="prev-card"><span>⚠️</span><span>Always wear PPE (gloves, mask, goggles) when applying any chemical treatments</span></div>
+            <div class="prev-card"><span>🧪</span><span>Alternate between different fungicide groups to prevent resistance development</span></div>
+          </div>
+        </div>
+        <div class="result-card" style="margin-top:0;">
+          <div class="section-title">🗄️ CSV Knowledge Base</div>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.75rem;">70 disease records loaded from your database covering chemicals, symptoms, and cultural practices.</p>
+          <div id="db-stat-row" class="stats-row" style="margin-bottom:0;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── WEATHER ── -->
+<div id="page-weather" class="page">
+  <div class="main-content">
+    <h2 class="section-heading">Weather Advisory</h2>
+    <p class="section-sub">Enter your location to get real-time weather data and disease risk alerts for your crops.</p>
+    <div class="weather-location-row">
+      <input type="text" id="weather-city" placeholder="Enter city name (e.g. Bengaluru, Mumbai, Delhi)" value="Bengaluru">
+      <button onclick="fetchWeather()">🌤️ Get Weather</button>
+    </div>
+    <div id="weather-content">
+      <div class="no-results"><span class="icon">🌤️</span>Enter a city name above to load weather data and disease risk analysis.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── DASHBOARD ── -->
+<div id="page-dashboard" class="page">
+  <div class="main-content">
+    <h2 class="section-heading">Farmer Dashboard</h2>
+    <p class="section-sub">Track your diagnostic activity, frequently detected diseases, and platform statistics.</p>
+    <div class="dash-grid" id="dash-stats"></div>
+    <div class="two-col" style="margin-top:0;">
+      <div>
+        <div class="result-card">
+          <div class="section-title">🦠 Recent Diagnoses</div>
+          <div id="dash-recent"><div class="no-results" style="padding:1rem;"><span class="icon" style="font-size:1.5rem;">🌱</span>No diagnoses yet.</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="result-card">
+          <div class="section-title">📈 Frequently Detected</div>
+          <div id="dash-freq"><div class="no-results" style="padding:1rem;"><span class="icon" style="font-size:1.5rem;">📊</span>No data yet.</div></div>
+        </div>
+        <div class="result-card" style="margin-top:1rem;">
+          <div class="section-title">🧪 Most Used Chemicals</div>
+          <div id="dash-chems"><div class="no-results" style="padding:1rem;"><span class="icon" style="font-size:1.5rem;">🔬</span>No data yet.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── HISTORY ── -->
+<div id="page-history" class="page">
+  <div class="main-content">
+    <h2 class="section-heading">Scan History</h2>
+    <p class="section-sub">Your plant disease diagnoses from this session. Click any entry to revisit the full report.</p>
+    <div id="history-list">
+      <div class="no-results"><span class="icon">🌱</span>No scans yet. Upload a leaf image to get started!</div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</html>
