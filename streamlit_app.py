@@ -158,6 +158,11 @@ def load_prediction_model():
 # Load model early (cached)
 keras_model = load_prediction_model()
 
+def clean_html(html_str):
+    if not html_str:
+        return ""
+    return "\n".join(line.strip() for line in html_str.split("\n"))
+
 # ── CSS Styling Injection ──
 def inject_custom_css():
     st.markdown("""
@@ -510,7 +515,7 @@ if st.session_state.page == "diagnose":
             badge_html += f' <span class="badge {sev_badge}">{sev_class.upper()}</span>'
         badge_html += f' <span class="badge badge-blue">Confidence: {conf_pct}%</span>'
         
-        st.markdown(f"""
+        st.markdown(clean_html(f"""
         <div class="premium-card">
             <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 12px;">
                 <div style="font-size: 32px;">{sev_emoji}</div>
@@ -523,11 +528,11 @@ if st.session_state.page == "diagnose":
                 📋 <strong>{translate_text("Clinical Summary", lang)}:</strong> {r.get("summary")}
             </div>
         </div>
-        """, unsafe_allow_html=True)
+        """), unsafe_allow_html=True)
         
         if not r.get("is_healthy"):
             # Info Grid
-            st.markdown(f"""
+            st.markdown(clean_html(f"""
             <div class="premium-card">
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
                     <div>
@@ -548,18 +553,18 @@ if st.session_state.page == "diagnose":
                     </div>
                 </div>
             </div>
-            """, unsafe_allow_html=True)
+            """), unsafe_allow_html=True)
             
             # Symptoms Page
             if r.get("symptoms"):
-                st.markdown(f"""
+                st.markdown(clean_html(f"""
                 <div class="premium-card">
                     <h4 style="color:#1a3a2a; margin-top:0;">🔍 {translate_text("Symptoms", lang)}</h4>
                     <ul style="padding-left: 20px;">
                         {"".join(f'<li style="margin-bottom:6px;">{s}</li>' for s in r["symptoms"])}
                     </ul>
                 </div>
-                """, unsafe_allow_html=True)
+                """), unsafe_allow_html=True)
                 
             # Chemical Controls
             if r.get("chemical_controls") and depth != "quick":
@@ -569,7 +574,7 @@ if st.session_state.page == "diagnose":
                     if c.get("image_url"):
                         img_html = f'<img src="{c["image_url"]}" style="width:100%; height:100%; object-fit:cover;" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'flex\';" />'
                     
-                    chem_cards_html += f"""
+                    chem_cards_html += clean_html(f"""
                     <div class="chem-card">
                         <div class="chem-img-wrap">
                             {img_html}
@@ -583,13 +588,13 @@ if st.session_state.page == "diagnose":
                             <div class="chem-info-text">💧 {c.get("application", "Spray")}</div>
                         </div>
                     </div>
-                    """
+                    """)
                     
                 risk_alert = ""
                 if r.get("resistance_risk"):
                     risk_alert = f'<div class="alert-card alert-warning">⚠️ {translate_text("Resistance Risk", lang)}: {r["resistance_risk"]}</div>'
                 
-                st.markdown(f"""
+                st.markdown(clean_html(f"""
                 <div class="premium-card">
                     <h4 style="color:#1a3a2a; margin-top:0;">🧪 {translate_text("Chemical Controls", lang)}</h4>
                     {risk_alert}
@@ -597,7 +602,7 @@ if st.session_state.page == "diagnose":
                         {chem_cards_html}
                     </div>
                 </div>
-                """, unsafe_allow_html=True)
+                """), unsafe_allow_html=True)
                 
             # Organic controls
             if r.get("organic_controls") and depth != "quick":
@@ -610,14 +615,14 @@ if st.session_state.page == "diagnose":
                 </div>
                 """ for o in r["organic_controls"])
                 
-                st.markdown(f"""
+                st.markdown(clean_html(f"""
                 <div class="premium-card">
                     <h4 style="color:#1a3a2a; margin-top:0;">🌿 {translate_text("Organic / Biological Controls", lang)}</h4>
                     <div style="margin-top:10px;">
                         {organic_cards_html}
                     </div>
                 </div>
-                """, unsafe_allow_html=True)
+                """), unsafe_allow_html=True)
                 
             # Prevention & Cultural
             if (r.get("prevention") or r.get("cultural_practices")) and depth != "quick":
@@ -637,14 +642,14 @@ if st.session_state.page == "diagnose":
                     </div>
                     """
                     
-                st.markdown(f"""
+                st.markdown(clean_html(f"""
                 <div class="premium-card">
                     <h4 style="color:#1a3a2a; margin-top:0;">🛡️ {translate_text("Prevention & Cultural Practices", lang)}</h4>
                     <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:10px; margin-top:10px;">
                         {prev_html}
                     </div>
                 </div>
-                """, unsafe_allow_html=True)
+                """), unsafe_allow_html=True)
         else:
             # Healthy Plant Tips
             st.markdown(f"""
