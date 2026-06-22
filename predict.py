@@ -160,8 +160,8 @@ def predict():
             os.makedirs("model", exist_ok=True)
             print("Model not found locally. Downloading from Google Drive...")
             try:
-                # File ID: 1HLTkq0dkZpt2jZv0LH87f94ZdKGWeSx_
-                file_id = "1HLTkq0dkZpt2jZv0LH87f94ZdKGWeSx_"
+                # File ID: 1d5CuK4ah9ac941RHJJ_5xrpjgwLH7O-t
+                file_id = "1d5CuK4ah9ac941RHJJ_5xrpjgwLH7O-t"
                 url = "https://docs.google.com/uc?export=download"
                 session = requests.Session()
                 
